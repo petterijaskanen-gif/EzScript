@@ -1,0 +1,10 @@
+# My first EzScript program
+
+text "Hello, World!"
+
+set name to "Developer"
+
+text "Welcome to EzScript!"
+
+if name is "Developer":
+    text "You are ready to code!"
